@@ -1,6 +1,6 @@
 // src/components/Projects.js
 import { useEffect, useRef } from "react";
-import { FaExternalLinkAlt } from "react-icons/fa";
+import { FaExternalLinkAlt, FaGooglePlay } from "react-icons/fa";
 import gsap from "gsap";
 import ScrollTrigger from "gsap/ScrollTrigger";
 
@@ -8,27 +8,24 @@ gsap.registerPlugin(ScrollTrigger);
 
 const projects = [
   {
-    name: "SUBG Quiz",
-    link: "https://subgquiz.com",
-    desc: "A quiz platform with levels, subscription models, and manual result control.",
+    name: "SUBG QUIZ",
+    initials: "SQ",
+    tagline: "Play Quizzes, Level Up, Get Certificates",
+    desc: "A subscription-based quiz platform with multi-level quizzes, free & premium content for all age groups.",
+    webLink: "https://subgquiz.com",
+    appLink: "https://play.google.com/store/apps/details?id=com.subgapp",
+    gradient: "from-indigo-500 to-purple-600",
   },
   {
-    name: "Kuexa",
-    link: "https://kuexa.com",
-    desc: "A modern platform for salon booking and management solutions.",
-  },
-  {
-    name: "AppNEA",
-    link: "https://www.app-nea.com",
-    desc: "Healthcare and therapy assistance platform for sleep apnea patients.",
-  },
-  {
-    name: "ShipFinex",
-    link: "https://www.shipfinex.com",
-    desc: "Decentralized maritime investment platform powered by Web3.",
+    name: "AAJEXAM",
+    initials: "AE",
+    tagline: "Prepare Your Exam Today",
+    desc: "A mock test & exam preparation platform with Practice Tests, PYQs, Quizzes and performance tracking.",
+    webLink: "https://aajexam.com",
+    appLink: "https://play.google.com/store/apps/details?id=com.aajexam.app",
+    gradient: "from-orange-500 to-rose-600",
   },
 ];
-
 
 export default function Projects() {
   const ref = useRef();
@@ -51,35 +48,80 @@ export default function Projects() {
 
   return (
     <section
+      id="products"
       ref={ref}
-      className="h-screen px-6 py-20 bg-gradient-to-br from-blue-100 to-indigo-200 dark:from-blue-900 dark:to-indigo-800 transition-colors duration-500 flex items-center"
+      className="relative min-h-screen px-6 py-20 bg-white border-t border-gray-200 overflow-hidden flex items-center"
     >
-      <div className="max-w-6xl mx-auto w-full">
-        <h2 className="text-2xl md:text-4xl font-bold text-gray-900 dark:text-white text-center mb-10">
-          Featured Projects
-        </h2>
+      <div className="pointer-events-none absolute top-0 left-1/4 w-72 h-72 bg-blue-100/60 rounded-full blur-3xl" />
+      <div className="pointer-events-none absolute bottom-0 right-0 w-80 h-80 bg-indigo-100/60 rounded-full blur-3xl" />
 
-        <div className="grid md:grid-cols-2 gap-2 md:gap-6">
+      <div className="relative z-10 max-w-5xl mx-auto w-full">
+        <div className="text-center mb-10">
+          <span className="inline-block text-xs md:text-sm font-semibold tracking-widest uppercase text-indigo-700 bg-indigo-50 px-4 py-1.5 rounded-full shadow-sm mb-4">
+            What I've built
+          </span>
+          <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-2">
+            My Products
+          </h2>
+          <p className="text-center text-gray-600">
+            Two products I've built and grown end-to-end — web &amp; mobile.
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-2 gap-6 md:gap-8">
           {projects.map((project, idx) => (
-            <a
+            <div
               key={idx}
-              href={project.link}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-white dark:bg-gray-900 p-2 md:p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300 flex flex-col justify-between hover:scale-[1.01]"
+              className="group relative bg-white rounded-2xl shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 overflow-hidden flex flex-col border border-gray-100"
             >
-              <div>
-                <h3 className="text-xl md:text-2xl font-semibold text-gray-800 dark:text-white mb-2">
-                  {project.name}
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300 text-sm mb-4">
+              <div className={`h-2 bg-gradient-to-r ${project.gradient}`} />
+
+              <div className="p-6 flex flex-col flex-1">
+                <div className="flex items-center gap-4 mb-3">
+                  <div
+                    className={`w-12 h-12 shrink-0 rounded-xl flex items-center justify-center text-white font-bold text-lg bg-gradient-to-br ${project.gradient} shadow-md group-hover:scale-110 transition`}
+                  >
+                    {project.initials}
+                  </div>
+                  <div>
+                    <h3 className="text-xl md:text-2xl font-bold text-gray-900 leading-tight">
+                      {project.name}
+                    </h3>
+                    <span className="inline-flex items-center gap-1.5 text-xs font-medium text-green-700">
+                      <span className="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse" />
+                      Live
+                    </span>
+                  </div>
+                </div>
+                <p
+                  className={`text-sm font-medium mb-3 bg-gradient-to-r ${project.gradient} bg-clip-text text-transparent`}
+                >
+                  {project.tagline}
+                </p>
+                <p className="text-gray-600 text-sm mb-6 flex-1">
                   {project.desc}
                 </p>
+
+                <div className="flex flex-wrap gap-3">
+                  <a
+                    href={project.webLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`flex items-center gap-2 text-sm font-semibold px-4 py-2 rounded-full text-white bg-gradient-to-r ${project.gradient} shadow-sm hover:shadow-md hover:scale-[1.03] transition`}
+                  >
+                    Visit Website <FaExternalLinkAlt size={12} />
+                  </a>
+                  <a
+                    href={project.appLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-2 text-sm font-semibold px-4 py-2 rounded-full text-gray-800 border border-gray-300 hover:bg-gray-100 transition"
+                  >
+                    <FaGooglePlay /> Get the App
+                  </a>
+                </div>
               </div>
-              <span className="text-blue-600 dark:text-yellow-300 flex items-center gap-1 text-sm font-medium mt-auto">
-                Visit Site <FaExternalLinkAlt />
-              </span>
-            </a>
+            </div>
           ))}
         </div>
       </div>
