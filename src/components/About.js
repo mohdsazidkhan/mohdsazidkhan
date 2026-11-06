@@ -47,21 +47,21 @@ export default function About() {
   return (
     <section
       id="about"
-      className="relative min-h-screen flex items-center overflow-hidden bg-white border-t border-gray-200 px-6 py-20"
+      className="relative flex min-h-screen items-center overflow-hidden border-t border-[var(--border-color)] bg-[var(--surface)] px-6 py-20"
     >
-      <div className="pointer-events-none absolute -top-16 -right-16 w-72 h-72 bg-indigo-100/60 rounded-full blur-3xl" />
-      <div className="pointer-events-none absolute bottom-0 -left-16 w-64 h-64 bg-purple-100/60 rounded-full blur-3xl" />
+      <div className="pointer-events-none absolute -right-16 -top-16 h-72 w-72 rounded-full bg-amber-100/70 blur-3xl dark:bg-amber-500/10" />
+      <div className="pointer-events-none absolute -bottom-16 -left-16 h-64 w-64 rounded-full bg-stone-200/60 blur-3xl dark:bg-amber-700/10" />
 
       <div ref={ref} className="relative z-10 max-w-3xl mx-auto text-center">
-        <span className="inline-block text-xs md:text-sm font-semibold tracking-widest uppercase text-indigo-700 bg-indigo-50 px-4 py-1.5 rounded-full shadow-sm mb-5">
+        <span className="mb-5 inline-block rounded-full bg-[var(--brand-accent-soft)] px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-[var(--brand-accent)] shadow-sm md:text-sm">
           Get to know me
         </span>
 
-        <FaUserTie className="text-4xl md:text-5xl mx-auto mb-6 text-indigo-800" />
-        <h2 className="text-2xl md:text-3xl font-bold mb-4 text-gray-900">
+        <FaUserTie className="mx-auto mb-6 text-4xl text-[var(--brand-accent)] md:text-5xl" />
+        <h2 className="mb-4 text-2xl font-bold text-[var(--text-primary)] md:text-3xl">
           About Me
         </h2>
-        <p className="text-base md:text-xl leading-relaxed text-gray-700 mb-10">
+        <p className="mb-10 text-base leading-relaxed text-[var(--text-secondary)] md:text-xl">
           I'm a seasoned Front-End Developer with a strong foundation in HTML, CSS,
           JavaScript, and expertise in React, Next.js, Tailwind CSS, Bootstrap, Ant
           Design, Chakra UI, and Syncfusion UI. My backend knowledge includes Node.js,
@@ -73,12 +73,12 @@ export default function About() {
           {stats.map((stat) => (
             <div
               key={stat.label}
-              className="bg-gray-50 rounded-2xl py-4 px-2 shadow-sm border border-gray-100"
+              className="rounded-2xl border border-[var(--border-color)] bg-[var(--surface-muted)] px-2 py-4 shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-md"
             >
-              <p className="text-2xl md:text-3xl font-extrabold bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">
+              <p className="text-2xl md:text-3xl font-extrabold bg-gradient-to-r from-[var(--brand-accent)] to-[var(--brand-accent-strong)] bg-clip-text text-transparent">
                 {stat.value}
               </p>
-              <p className="text-[11px] md:text-xs font-medium text-gray-600 mt-1">
+              <p className="mt-1 text-[11px] font-medium text-[var(--text-secondary)] md:text-xs">
                 {stat.label}
               </p>
             </div>
@@ -89,7 +89,7 @@ export default function About() {
           {skills.map((skill) => (
             <span
               key={skill}
-              className="px-4 py-1.5 rounded-full text-xs md:text-sm font-medium bg-gray-50 text-gray-800 shadow-sm border border-gray-100 hover:bg-white hover:shadow-md hover:-translate-y-0.5 transition"
+              className="rounded-full border border-[var(--border-color)] bg-[var(--surface-muted)] px-4 py-1.5 text-xs font-medium text-[var(--text-primary)] shadow-sm transition hover:-translate-y-0.5 hover:border-[var(--brand-accent)] hover:shadow-md md:text-sm"
             >
               {skill}
             </span>

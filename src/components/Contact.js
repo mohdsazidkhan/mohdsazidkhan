@@ -56,19 +56,19 @@ export default function Contact() {
     <section
       id="contact"
       ref={ref}
-      className="relative min-h-screen py-20 px-6 bg-white border-t border-gray-200 overflow-hidden flex items-center"
+      className="relative flex min-h-screen items-center overflow-hidden border-t border-[var(--border-color)] bg-[var(--surface)] px-6 py-20"
     >
-      <div className="pointer-events-none absolute top-0 right-1/4 w-72 h-72 bg-rose-100/60 rounded-full blur-3xl" />
-      <div className="pointer-events-none absolute bottom-0 left-0 w-64 h-64 bg-pink-100/60 rounded-full blur-3xl" />
+      <div className="pointer-events-none absolute right-1/4 top-0 h-72 w-72 rounded-full bg-amber-100/60 blur-3xl dark:bg-amber-500/10" />
+      <div className="pointer-events-none absolute bottom-0 left-0 h-64 w-64 rounded-full bg-stone-200/60 blur-3xl dark:bg-stone-500/10" />
 
-      <div className="relative z-10 max-w-xl mx-auto text-center w-full bg-gray-50 border border-gray-100 rounded-3xl shadow-xl px-6 py-10 md:px-10 md:py-14">
-        <span className="inline-block text-xs md:text-sm font-semibold tracking-widest uppercase text-red-700 bg-white px-4 py-1.5 rounded-full shadow-sm mb-5">
+      <div className="relative z-10 mx-auto w-full max-w-xl rounded-3xl border border-[var(--border-color)] bg-[var(--surface-muted)] px-6 py-10 text-center shadow-xl md:px-10 md:py-14">
+        <span className="mb-5 inline-block rounded-full bg-[var(--brand-accent-soft)] px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-[var(--brand-accent)] shadow-sm md:text-sm">
           Let's talk
         </span>
-        <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+        <h2 className="mb-4 text-3xl font-bold text-[var(--text-primary)] md:text-4xl">
           Let's Connect
         </h2>
-        <p className="mb-8 text-base md:text-lg text-gray-700">
+        <p className="mb-8 text-base text-[var(--text-secondary)] md:text-lg">
           Reach out to me anytime on the platforms below 👇
         </p>
 
@@ -83,11 +83,11 @@ export default function Contact() {
               className="group flex flex-col items-center gap-2"
             >
               <span
-                className={`w-14 h-14 flex items-center justify-center rounded-full bg-white text-2xl text-gray-800 shadow-md transition-all duration-300 group-hover:scale-110 group-hover:shadow-lg ${hover}`}
+                className={`flex h-14 w-14 items-center justify-center rounded-full border border-[var(--border-color)] bg-[var(--surface)] text-2xl text-[var(--text-primary)] shadow-md transition-all duration-300 group-hover:scale-110 group-hover:shadow-lg ${hover}`}
               >
                 <Icon />
               </span>
-              <span className="text-xs font-medium text-gray-600">{label}</span>
+              <span className="text-xs font-medium text-[var(--text-secondary)]">{label}</span>
             </a>
           ))}
         </div>

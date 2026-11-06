@@ -6,26 +6,27 @@ export default function Intro() {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden bg-white border-t border-gray-200 text-center px-4"
+      className="relative flex min-h-[calc(100vh-4rem)] flex-col items-center justify-center overflow-hidden border-t border-[var(--border-color)] bg-[var(--page-bg)] px-4 py-20 text-center"
     >
-      <div className="pointer-events-none absolute -top-24 -left-24 w-72 h-72 md:w-96 md:h-96 bg-indigo-100/60 rounded-full blur-3xl animate-pulse-slow" />
-      <div className="pointer-events-none absolute -bottom-24 -right-24 w-72 h-72 md:w-96 md:h-96 bg-pink-100/60 rounded-full blur-3xl animate-pulse-slow" />
-      <div className="pointer-events-none absolute top-1/3 right-1/4 w-40 h-40 bg-purple-100/50 rounded-full blur-2xl" />
+      <div className="pointer-events-none absolute -left-24 -top-24 h-72 w-72 animate-pulse-slow rounded-full bg-amber-200/50 blur-3xl dark:bg-amber-500/10 md:h-96 md:w-96" />
+      <div className="pointer-events-none absolute -bottom-24 -right-24 h-72 w-72 animate-pulse-slow rounded-full bg-stone-200/70 blur-3xl dark:bg-amber-700/10 md:h-96 md:w-96" />
+      <div className="pointer-events-none absolute right-1/4 top-1/3 h-40 w-40 rounded-full bg-yellow-100/70 blur-2xl dark:bg-yellow-500/10" />
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(var(--border-color)_0.7px,transparent_0.7px)] [background-size:28px_28px] opacity-30 [mask-image:radial-gradient(ellipse_at_center,black,transparent_75%)]" />
 
-      <div className="relative z-10 flex flex-col items-center animate-fade-up">
-        <span className="mb-5 inline-flex items-center gap-2 text-xs md:text-sm font-semibold tracking-widest uppercase text-gray-900 bg-gray-100 px-4 py-1.5 rounded-full shadow-sm">
+      <div className="animate-fade-up relative z-10 flex max-w-4xl flex-col items-center">
+        <span className="mb-6 inline-flex items-center gap-2 rounded-full border border-[var(--border-color)] bg-[var(--surface)]/80 px-4 py-2 text-xs font-semibold uppercase tracking-widest text-[var(--text-secondary)] shadow-sm backdrop-blur md:text-sm">
           <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
           Available for freelance &amp; collabs
         </span>
 
-        <h1 className="text-3xl sm:text-4xl md:text-6xl font-extrabold mb-4 md:mb-6 text-black leading-tight">
+        <h1 className="mb-5 text-4xl font-extrabold leading-tight tracking-tight text-[var(--text-primary)] sm:text-5xl md:text-7xl">
           Hi, I'm{' '}
-          <span className="bg-gradient-to-r from-indigo-600 via-blue-600 to-pink-600 bg-clip-text text-transparent">
+          <span className="bg-gradient-to-r from-[var(--brand-accent)] to-[var(--brand-accent-strong)] bg-clip-text text-transparent">
             MOHD SAZID KHAN
           </span>
         </h1>
 
-        <h2 className="text-xl sm:text-2xl md:text-3xl font-medium text-gray-800 mb-8 min-h-[2.5rem]">
+        <h2 className="mb-4 min-h-[2.5rem] text-lg font-medium text-[var(--text-secondary)] sm:text-2xl md:text-3xl">
           <Typewriter
             words={[
               'Software Engineer 💻',
@@ -41,17 +42,20 @@ export default function Intro() {
             delaySpeed={1500}
           />
         </h2>
+        <p className="mb-9 max-w-2xl text-sm leading-7 text-[var(--text-secondary)] sm:text-base md:text-lg">
+          I build thoughtful digital experiences, from polished interfaces to full-stack products.
+        </p>
 
-        <div className="flex flex-wrap justify-center gap-4">
+        <div className="flex flex-wrap justify-center gap-3">
           <a
             href="#products"
-            className="px-6 py-3 rounded-full text-sm md:text-base font-semibold text-white bg-gray-900 shadow-md hover:shadow-xl hover:scale-105 transition"
+            className="rounded-full bg-gradient-to-r from-[var(--brand-accent)] to-[var(--brand-accent-strong)] px-6 py-3 text-sm font-semibold text-[var(--brand-button-text)] shadow-lg transition duration-200 hover:-translate-y-0.5 hover:shadow-xl md:text-base"
           >
             View My Products
           </a>
           <a
             href="#contact"
-            className="px-6 py-3 rounded-full text-sm md:text-base font-semibold text-gray-900 border-2 border-gray-900 hover:bg-gray-900/5 transition"
+            className="rounded-full border border-[var(--border-color)] bg-[var(--surface)] px-6 py-3 text-sm font-semibold text-[var(--text-primary)] shadow-sm transition duration-200 hover:-translate-y-0.5 hover:border-[var(--brand-accent)] hover:shadow-md md:text-base"
           >
             Get In Touch
           </a>
@@ -61,7 +65,7 @@ export default function Intro() {
       <a
         href="#about"
         aria-label="Scroll to About"
-        className="absolute bottom-8 z-10 text-gray-900/70 hover:text-gray-900 animate-bounce"
+        className="absolute bottom-8 z-10 animate-bounce text-[var(--text-secondary)] transition hover:text-[var(--brand-accent)]"
       >
         <FaArrowDown size={20} />
       </a>

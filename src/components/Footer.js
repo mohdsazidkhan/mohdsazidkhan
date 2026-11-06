@@ -17,13 +17,13 @@ const socials = [
 
 export default function Footer() {
   return (
-    <footer className="relative bg-white border-t border-gray-200 text-center pt-10 pb-6 px-4">
+    <footer className="relative border-t border-[var(--border-color)] bg-[var(--page-bg)] px-4 pb-6 pt-10 text-center">
       <div className="flex flex-wrap justify-center gap-6 mb-5">
         {links.map((link) => (
           <a
             key={link.href}
             href={link.href}
-            className="text-sm font-medium text-gray-700 hover:text-indigo-600 transition"
+            className="text-sm font-medium text-[var(--text-secondary)] transition hover:text-[var(--brand-accent)]"
           >
             {link.label}
           </a>
@@ -38,19 +38,19 @@ export default function Footer() {
             target="_blank"
             rel="noreferrer"
             aria-label={label}
-            className="w-9 h-9 flex items-center justify-center rounded-full bg-gray-50 border border-gray-100 text-gray-700 shadow-sm hover:text-indigo-600 hover:shadow-md hover:-translate-y-0.5 transition"
+            className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--border-color)] bg-[var(--surface)] text-[var(--text-secondary)] shadow-sm transition hover:-translate-y-0.5 hover:text-[var(--brand-accent)] hover:shadow-md"
           >
             <Icon size={14} />
           </a>
         ))}
       </div>
 
-      <p className="text-sm md:text-base text-gray-800">
+      <p className="text-sm text-[var(--text-primary)] md:text-base">
         &copy; {new Date().getFullYear()} Mohd Sazid Khan. All rights reserved.
       </p>
       <a
         href="#home"
-        className="inline-block mt-2 text-xs md:text-sm font-medium text-indigo-600 hover:underline"
+        className="mt-2 inline-block text-xs font-medium text-[var(--brand-accent)] hover:underline md:text-sm"
       >
         Back to top ↑
       </a>

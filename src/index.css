@@ -2,13 +2,54 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  color-scheme: light;
+  --page-bg: #f7f6f2;
+  --surface: #ffffff;
+  --surface-muted: #f1efe9;
+  --text-primary: #191816;
+  --text-secondary: #57534b;
+  --border-color: #e6e1d6;
+  --brand-accent: #80520e;
+  --brand-accent-hover: #704600;
+  --brand-accent-soft: #f7edd9;
+  --brand-accent-strong: #8a5a10;
+  --brand-button-text: #ffffff;
+}
+
+:root.dark {
+  color-scheme: dark;
+  --page-bg: #121211;
+  --surface: #1b1a18;
+  --surface-muted: #24221e;
+  --text-primary: #f5f2eb;
+  --text-secondary: #c5beb0;
+  --border-color: #39352c;
+  --brand-accent: #e0b557;
+  --brand-accent-hover: #efc96e;
+  --brand-accent-soft: #352b19;
+  --brand-accent-strong: #f0c867;
+  --brand-button-text: #191816;
+}
+
 html {
   scroll-behavior: smooth;
 }
 
 body {
   font-family: 'Ubuntu', ui-sans-serif, system-ui, sans-serif;
-  background-color: #ffffff;
+  background-color: var(--page-bg);
+  color: var(--text-primary);
+  transition: background-color 300ms ease, color 300ms ease;
+}
+
+section,
+footer,
+nav {
+  transition:
+    background-color 300ms ease,
+    border-color 300ms ease,
+    color 300ms ease;
 }
 
 ::-webkit-scrollbar {
@@ -20,6 +61,10 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #a5b4fc;
+  background: #c49a46;
   border-radius: 9999px;
+}
+
+:root.dark ::-webkit-scrollbar-thumb {
+  background: #d8ad55;
 }
