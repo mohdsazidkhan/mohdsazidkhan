@@ -64,13 +64,13 @@ export default function Projects() {
       <div className="relative z-10 max-w-5xl mx-auto w-full">
         <div className="mb-10 text-center">
           <span className="mb-4 inline-block rounded-full bg-[var(--brand-accent-soft)] px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-[var(--brand-accent)] shadow-sm md:text-sm">
-            What I've built
+            What I&apos;ve built
           </span>
           <h2 className="mb-2 text-2xl font-bold text-[var(--text-primary)] md:text-4xl">
             My Own Products
           </h2>
           <p className="text-center text-[var(--text-secondary)]">
-            Two products I've built and grown end-to-end — web &amp; mobile.
+            Two products I&apos;ve built and grown end-to-end — web &amp; mobile.
           </p>
         </div>
 

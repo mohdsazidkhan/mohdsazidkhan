@@ -62,7 +62,7 @@ export default function About() {
           About Me
         </h2>
         <p className="mb-10 text-base leading-relaxed text-[var(--text-secondary)] md:text-xl">
-          I'm a seasoned Front-End Developer with a strong foundation in HTML, CSS,
+          I&apos;m a seasoned Front-End Developer with a strong foundation in HTML, CSS,
           JavaScript, and expertise in React, Next.js, Tailwind CSS, Bootstrap, Ant
           Design, Chakra UI, and Syncfusion UI. My backend knowledge includes Node.js,
           Express.js, MongoDB, MySQL, and PHP — making me well-equipped to build

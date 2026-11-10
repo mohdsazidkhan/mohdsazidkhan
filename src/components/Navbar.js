@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { FaBars, FaMoon, FaSun, FaTimes } from "react-icons/fa";
+import Image from "next/image";
 
 const links = [
   { label: "Home", href: "#home" },
@@ -49,7 +50,7 @@ export default function Navbar({ isDarkMode, onToggleTheme }) {
       >
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
           <a href="#home" className="flex items-center gap-2 dark:rounded-lg dark:bg-white dark:px-2 dark:py-1">
-            <img src="/logo-nav.png" alt="MOHD SAZID KHAN" className="h-9 w-auto md:h-11" />
+            <Image src="/logo-nav.png" alt="MOHD SAZID KHAN" width={346} height={300} className="h-9 w-auto md:h-11" />
           </a>
 
           <div className="hidden items-center gap-8 md:flex">
@@ -94,7 +95,7 @@ export default function Navbar({ isDarkMode, onToggleTheme }) {
         }`}
       >
         <div className="flex items-center justify-between border-b border-[var(--border-color)] px-6 py-4">
-          <img src="/logo-nav.png" alt="MOHD SAZID KHAN" className="h-9 w-auto rounded-lg dark:bg-white dark:p-1" />
+          <Image src="/logo-nav.png" alt="MOHD SAZID KHAN" width={346} height={300} className="h-9 w-auto rounded-lg dark:bg-white dark:p-1" />
           <button
             onClick={() => setOpen(false)}
             aria-label="Close menu"

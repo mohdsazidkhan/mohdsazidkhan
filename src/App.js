@@ -1,3 +1,5 @@
+"use client";
+
 import { useEffect, useState } from 'react';
 import Navbar from './components/Navbar';
 import About from './components/About';
@@ -8,15 +10,20 @@ import LenisScroll from './LenisScroll';
 import Intro from './components/Intro';
 
 function App() {
-  const [isDarkMode, setIsDarkMode] = useState(
-    () => window.localStorage.getItem('portfolio-theme') === 'dark'
-  );
+  const [isDarkMode, setIsDarkMode] = useState(false);
+  const [themeLoaded, setThemeLoaded] = useState(false);
 
   useEffect(() => {
+    setIsDarkMode(window.localStorage.getItem('portfolio-theme') === 'dark');
+    setThemeLoaded(true);
+  }, []);
+
+  useEffect(() => {
+    if (!themeLoaded) return;
     document.documentElement.classList.toggle('dark', isDarkMode);
     document.documentElement.style.colorScheme = isDarkMode ? 'dark' : 'light';
     window.localStorage.setItem('portfolio-theme', isDarkMode ? 'dark' : 'light');
-  }, [isDarkMode]);
+  }, [isDarkMode, themeLoaded]);
 
   return (
     <div className="min-h-screen bg-[var(--page-bg)] text-[var(--text-primary)] transition-colors duration-300">

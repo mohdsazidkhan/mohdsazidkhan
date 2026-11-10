@@ -63,10 +63,10 @@ export default function Contact() {
 
       <div className="relative z-10 mx-auto w-full max-w-xl rounded-3xl border border-[var(--border-color)] bg-[var(--surface-muted)] px-6 py-10 text-center shadow-xl md:px-10 md:py-14">
         <span className="mb-5 inline-block rounded-full bg-[var(--brand-accent-soft)] px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-[var(--brand-accent)] shadow-sm md:text-sm">
-          Let's talk
+          Let&apos;s talk
         </span>
         <h2 className="mb-4 text-3xl font-bold text-[var(--text-primary)] md:text-4xl">
-          Let's Connect
+          Let&apos;s Connect
         </h2>
         <p className="mb-8 text-base text-[var(--text-secondary)] md:text-lg">
           Reach out to me anytime on the platforms below 👇

@@ -20,7 +20,7 @@ export default function Intro() {
         </span>
 
         <h1 className="mb-5 text-4xl font-extrabold leading-tight tracking-tight text-[var(--text-primary)] sm:text-5xl md:text-7xl">
-          Hi, I'm{' '}
+          Hi, I&apos;m{' '}
           <span className="bg-gradient-to-r from-[var(--brand-accent)] to-[var(--brand-accent-strong)] bg-clip-text text-transparent">
             MOHD SAZID KHAN
           </span>
