@@ -66,6 +66,7 @@ export default function RootLayout({ children }) {
           name="business-profile-verification"
           content="oSPDHpN_T-5i77e5Ig2QdpThmovXKvcbtxrJUNfzD1Y"
         />
+
       </head>
       <body>
         {children}
